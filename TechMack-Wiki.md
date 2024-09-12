@@ -1,4 +1,4 @@
-TechMack-ERP wiki!
+
 ## Sobre o Projeto
 A Mobile Eletronics enfrenta dificuldades no gerenciamento de estoque, atendimento ao cliente e controle de vendas devido ao aumento das operações. Nossa equipe da Universidade Presbiteriana Mackenzie foi contratada para desenvolver uma solução ERP (Enterprise Resource Planning), que proporcionará uma plataforma integrada e eficiente para resolver esses problemas.
 ##
